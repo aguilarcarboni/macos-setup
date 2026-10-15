@@ -118,6 +118,9 @@ mas install 310633997
 # Wipr
 mas install 1662217862
 
+# Amphetamine
+mas get 937984704
+
 # ChatGPT
 brew install --cask chatgpt
 
