@@ -124,6 +124,12 @@ mas get 937984704
 # ChatGPT
 brew install --cask chatgpt
 
+# Obsidian
+brew install --cask obsidian
+
+# Cap
+brew install --cask cap
+
 # Markdown previews in Quick Look (regular and developer machines only)
 if [[ "${server}" =~ ^[Nn]$ ]]; then
     brew install --cask --force qlmarkdown
@@ -138,6 +144,10 @@ if [[ "${server}" =~ ^[Nn]$ ]]; then
 fi
 
 # Multiviewer
+
+# Smart Comic Reader (manual App Store installation)
+
+# Swiptv (manual App Store installation)
 
 ###############################################################################
 # Install Optional Applications
@@ -172,6 +182,9 @@ if [[ -z "${developer}" || "${developer}" =~ ^[Yy]$ ]]; then
 
     # VS Code
     brew install --cask visual-studio-code
+
+    # Beyond Compare
+    brew install --cask beyond-compare
 
     # Google Cloud CLI
     brew install --cask gcloud-cli
